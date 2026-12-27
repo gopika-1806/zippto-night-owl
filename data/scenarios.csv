@@ -1,0 +1,6 @@
+city,night_orders,orders_per_store_night,cm_now,cm_all_pay_fee,loss_now,total_all_pay_fee,breakeven_orders_per_store_night
+ALL,29343,32.7,-21.52,-8.1,-631513.0,-237663.0,37.0
+Bengaluru,10070,45.0,-1.77,11.49,-17816.0,115659.0,36.7
+Gurugram,5239,23.4,-50.65,-37.04,-265380.0,-194030.0,37.5
+Hyderabad,5061,22.6,-52.14,-39.03,-263896.0,-197521.0,36.6
+Mumbai,8973,40.1,-9.41,4.26,-84422.0,38228.0,37.3
